@@ -10,3 +10,4 @@ Atividades e jogos simples feitos em Português do Brasil com/para meus alunos.
 • [Batalha Espacial](https://scratch.mit.edu/projects/1193084634/)<br>
 • [Gostosuras ou travessuras](https://scratch.mit.edu/projects/1072951533)<br>
 • [Jogo simples de Páscoa](https://scratch.mit.edu/projects/976241696/)<br>
+• [Jogo "do dinossauro" Google](https://scratch.mit.edu/projects/1453247253)<br>
